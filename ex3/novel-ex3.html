@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>フォーランダル沖海戦</title>
+    <link rel="stylesheet" href="novel-ex3.css">
+</head>
+<body>
+    <a href="../index.html">[ トップに戻る ]</a>
+    <h1>★ フォーランダル沖海戦 ★</h1>
+
+    <div class="stage" id="stage">
+        <canvas id="ex3-canvas"></canvas>
+        <div class="card" id="card" hidden></div>
+
+        <div class="cover" id="cover-start">
+            <div class="big">フォーランダル沖海戦</div>
+            <div>短編SF ／ 作戦室から見る海戦</div>
+            <div class="blink" style="margin-top:12px;">▶ Enter / Space / タップ で開始</div>
+        </div>
+        <div class="cover" id="cover-end" hidden>
+            <div class="big">― 終 ―</div>
+            <div>フォーランダル沖海戦</div>
+            <div class="btns">
+                <button id="btn-restart2">[ 最初から ]</button>
+                <button id="btn-home">[ トップに戻る ]</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="dialog" id="dialog">
+        <div class="d-head"><span class="post-number" id="who"></span></div>
+        <div class="d-text" id="text"></div>
+        <span class="d-next" id="next" hidden>▼</span>
+    </div>
+
+    <div class="ctrl">
+        <button id="btn-log">[ ログ ]</button>
+        <button id="btn-auto" class="off">[ オート OFF ]</button>
+        <button id="btn-restart">[ 最初から ]</button>
+    </div>
+    <div class="hint">Enter / Space / → キー、または画面タップで進みます</div>
+
+    <div class="logbox" id="logbox" hidden></div>
+
+    <div class="back-link"><a href="../index.html">[ トップに戻る ]</a></div>
+
+    <!-- 台本データ → 描画・進行エンジン の順に読み込みます -->
+    <script src="novel-ex3-story.js"></script>
+    <script src="novel-ex3.js"></script>
+</body>
+</html>
